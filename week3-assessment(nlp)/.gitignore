@@ -11,4 +11,7 @@ __pycache__/
 .venv/
 venv/
 .env
-"@ | Set-Content .gitignore
+saved_model/
+training_output/
+model.pt
+best_model.pth
