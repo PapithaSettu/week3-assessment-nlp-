@@ -1,0 +1,14 @@
+@"
+*.pt
+*.pth
+*.safetensors
+*.bin
+training_output/
+saved_model/
+checkpoint-*/
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+"@ | Set-Content .gitignore
